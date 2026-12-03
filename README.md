@@ -8,9 +8,16 @@
 ![deps](https://img.shields.io/badge/dependencies-0-success)
 ![tests](https://img.shields.io/badge/checks-245%20assertions-success)
 
+<p align="center">
+  <img src="docs/social-preview-dark.webp#gh-dark-mode-only" alt="公务员网络培训助手：结构化题库 + AI/百度双源查答案，单文件，内置自检" width="820">
+  <img src="docs/social-preview-light.webp#gh-light-mode-only" alt="公务员网络培训助手：结构化题库 + AI/百度双源查答案，单文件，内置自检" width="820">
+</p>
+
 单文件、无构建、无第三方依赖、无遥测。可在油猴里直接读完。
 
-![面板](docs/social-preview-dark.webp)
+<p align="center">
+  <img src="docs/panel.webp" alt="面板" width="300">
+</p>
 
 ## 支持范围
 
